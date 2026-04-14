@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon Chatbot IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- ── HEADER ── -->
+    <header class="header">
+      <div class="header-left">
+        <div class="status-dot"></div>
+        <span class="header-title">Chatbot IA</span>
+      </div>
+      <div class="header-right">
+        <span class="header-model">Groq · Llama 3.3 70B</span>
+        <button id="reset-btn" class="reset-btn" title="Réinitialiser la conversation">↺</button>
+      </div>
+    </header>
+
+    <!-- ── ZONE DE MESSAGES ── -->
+    <main class="messages" id="messages">
+      <div class="message bot">
+        <div class="message-bubble">
+          Bonjour ! <br>
+          Je suis votre assistant IA. Posez-moi n'importe quelle question 👋
+        </div>
+      </div>
+    </main>
+
+    <!-- ── ZONE DE SAISIE ── -->
+    <footer class="input-area">
+      <input
+        type="text"
+        id="user-input"
+        class="input-field"
+        placeholder="Écrivez votre message..."
+        autocomplete="off"
+      />
+      <button id="send-btn" class="send-btn">Envoyer</button>
+    </footer>
+
+  </div>
+</body>
+</html>
