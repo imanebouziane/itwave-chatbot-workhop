@@ -3,7 +3,7 @@ const userInput         = document.getElementById("user-input");
 const sendBtn           = document.getElementById("send-btn");
 const resetBtn          = document.getElementById("reset-btn");
 
-const API_KEY = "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";
+const API_KEY = "API_KEY";
 const API_URL = "https://api.groq.com/openai/v1/chat/completions";
 const MODEL = "llama-3.3-70b-versatile";
 // PROMPT DEV
